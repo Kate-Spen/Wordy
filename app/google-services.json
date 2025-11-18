@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "569111174710",
+    "project_id": "wordy-22f32",
+    "storage_bucket": "wordy-22f32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569111174710:android:881acbe104e69802138297",
+        "android_client_info": {
+          "package_name": "com.Kate.Wordy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCu08SHMGTJaWLdXvj0k_1JbI3ayyWH1sY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
